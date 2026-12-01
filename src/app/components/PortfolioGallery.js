@@ -26,7 +26,8 @@ export default function PortfolioGallery() {
   };
 
   return (
-    <section className="mt-4 sm:mt-6 relative">
+    <section className="mt-1 sm:mt-2 relative">
+      <h1 className="text-3xl font-bold text-center mb-5 sm:mb-6 leading-tight">Gallery</h1>
       <div className="columns-1 sm:columns-2 lg:columns-3 gap-5">
         {galleryArtworks.map((artwork, idx) => (
           <button

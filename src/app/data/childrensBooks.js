@@ -1,25 +1,18 @@
 export const childrensBooks = [
   {
     slug: "donut-books-1-4",
-    cardTitle: "Donut Series — Books 1–4",
-    title: "Donut Series — Books 1–4",
-    author: "Karan Bhanushali",
+    cardTitle: "Donut Series (Books 1-4)",
+    title: "Donut Series (Books 1-4)",
     illustrator: "Karan Bhanushali",
     publication: "Alka Publications (2025)",
-    scope: "Full illustration and character consistency across a 12-book children’s series.",
+    scope: "Full illustration and character consistency across a 12-book children's series.",
     description:
       "Created a cohesive, colourful visual world around Donut the puppy, balancing expressive character acting with rich, inviting environments to support early-learning themes of curiosity, kindness, and everyday adventure.",
-    includedBooks: [
-      "Donut Learns to Roller Skate",
-      "Donut Witnesses Nature's Magic",
-      "Donut Bakes Cupcakes",
-      "Donut Has a Tummyache",
-    ],
     banner: {
       src: "/images/childrens-books/donut-books-1-4/banner.webp",
       width: 1400,
       height: 1400,
-      alt: "Donut Series Books 1–4 covers",
+      alt: "Donut Series (Books 1-4) covers",
     },
     spreads: [
       {
@@ -86,25 +79,18 @@ export const childrensBooks = [
   },
   {
     slug: "donut-books-5-8",
-    cardTitle: "Donut Series — Books 5–8",
-    title: "Donut Series — Books 5–8",
-    author: "Karan Bhanushali",
+    cardTitle: "Donut Series (Books 5-8)",
+    title: "Donut Series (Books 5-8)",
     illustrator: "Karan Bhanushali",
     publication: "Alka Publications (2025)",
-    scope: "Full illustration and character consistency across a 12-book children’s series.",
+    scope: "Full illustration and character consistency across a 12-book children's series.",
     description:
       "Created a cohesive, colourful visual world around Donut the puppy, balancing expressive character acting with rich, inviting environments to support early-learning themes of curiosity, kindness, and everyday adventure.",
-    includedBooks: [
-      "Donut: A Gift from the Heart",
-      "Donut: A Lesson in Honesty",
-      "Donut Learns Clay Modeling",
-      "Donut And a Little Squirrel",
-    ],
     banner: {
       src: "/images/childrens-books/donut-books-5-8/banner.webp",
       width: 1400,
       height: 1400,
-      alt: "Donut Series Books 5–8 covers",
+      alt: "Donut Series (Books 5-8) covers",
     },
     spreads: [
       {
@@ -165,25 +151,18 @@ export const childrensBooks = [
   },
   {
     slug: "donut-books-9-12",
-    cardTitle: "Donut Series — Books 9–12",
-    title: "Donut Series — Books 9–12",
-    author: "Karan Bhanushali",
+    cardTitle: "Donut Series (Books 9-12)",
+    title: "Donut Series (Books 9-12)",
     illustrator: "Karan Bhanushali",
     publication: "Alka Publications (2025)",
-    scope: "Full illustration and character consistency across a 12-book children’s series.",
+    scope: "Full illustration and character consistency across a 12-book children's series.",
     description:
       "Created a cohesive, colourful visual world around Donut the puppy, balancing expressive character acting with rich, inviting environments to support early-learning themes of curiosity, kindness, and everyday adventure.",
-    includedBooks: [
-      "Donut: The Joy of Drawing",
-      "Donut: A Tasty Space Adventure",
-      "Donut: A Beach Day to Remember",
-      "Donut: Rainy Day Adventure",
-    ],
     banner: {
       src: "/images/childrens-books/donut-books-9-12/banner.webp",
       width: 1400,
       height: 1400,
-      alt: "Donut Series Books 9–12 covers",
+      alt: "Donut Series (Books 9-12) covers",
     },
     spreads: [
       {
@@ -238,12 +217,11 @@ export const childrensBooks = [
   },
   {
     slug: "the-magical-acorn",
-    cardTitle: "The Magical Acorn — Personal Project",
+    cardTitle: "The Magical Acorn",
     title: "The Magical Acorn",
     subtitle: "The Adventure of Sunny the Squirrel",
-    author: "Karan Bhanushali",
     illustrator: "Karan Bhanushali",
-    publication: "Personal project",
+    publication: "Personal Project",
     description:
       "A whimsical picture book following Sunny, a curious little squirrel who plants a glowing acorn and climbs into a magical Cloud Kingdom. A gentle story about wonder, bravery, and finding magic in everyday adventures.",
     banner: {

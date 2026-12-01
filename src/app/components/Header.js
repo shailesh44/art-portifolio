@@ -10,16 +10,16 @@ const navItems = [
     label: "GALLERY",
     href: "/",
     gif: "/navbar/gallery.gif",
-    gifWidth: 244,
-    gifHeight: 50,
+    gifWidth: 716,
+    gifHeight: 162,
     isActivePath: (pathname) => pathname === "/" || pathname.startsWith("/gallery"),
   },
   {
-    label: "CHILDRENS BOOK",
+    label: "PICTURE BOOK",
     href: "/childrensbook",
-    gif: "/navbar/childrenbook.gif",
-    gifWidth: 497,
-    gifHeight: 50,
+    gif: "/navbar/Picture%20books.gif",
+    gifWidth: 1384,
+    gifHeight: 162,
   },
   {
     label: "SKETCHBOOK",
@@ -41,8 +41,15 @@ const navItems = [
     label: "ABOUT",
     href: "/about",
     gif: "/navbar/about.gif",
-    gifWidth: 203,
-    gifHeight: 50,
+    gifWidth: 593,
+    gifHeight: 162,
+  },
+  {
+    label: "CONTACT",
+    href: "/contact",
+    gif: "/navbar/Contact.gif",
+    gifWidth: 822,
+    gifHeight: 162,
   },
 ];
 
@@ -53,7 +60,7 @@ export default function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="flex flex-col items-center py-6 px-4 space-y-4">
+    <header className="flex flex-col items-center py-4 sm:py-5 px-4 space-y-3">
       <Link href="/" className="block" aria-label="Karan Sketchbook Home">
         <Image
           src="/images/branding/karan-sketchbook-logo.gif"
@@ -93,10 +100,10 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="relative h-6 flex items-center justify-center"
+              className="relative h-7 flex items-center justify-center"
               onClick={() => setMenuOpen(false)}
             >
-              {isActive ? (
+              {isActive && item.gif ? (
                 <Image
                   src={item.gif}
                   alt={item.label}
@@ -106,7 +113,15 @@ export default function Header() {
                   className="h-6 w-auto object-contain"
                 />
               ) : (
-                <span className="hover:underline underline-offset-4">{item.label}</span>
+                <span
+                  className={
+                    isActive
+                      ? "underline underline-offset-4"
+                      : "hover:underline underline-offset-4"
+                  }
+                >
+                  {item.label}
+                </span>
               )}
             </Link>
           );

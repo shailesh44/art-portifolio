@@ -4,15 +4,15 @@ import Footer from "./components/Footer";
 
 export const metadata = {
   title: "Karan Sketchbook",
-  description: "Illustration and children's book portfolio by Karan Bhanushali.",
+  description: "Illustration and picture book portfolio by Karan Bhanushali.",
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-white text-black font-vividly text-2xl flex flex-col">
+      <body className="min-h-screen bg-white text-black font-sans text-2xl leading-[1.15] flex flex-col">
         <Header />
-        <main className="flex-1 w-full max-w-5xl mx-auto px-4 pt-6 sm:pt-8">
+        <main className="flex-1 w-full max-w-5xl mx-auto px-4 pt-2 sm:pt-3">
           {children}
         </main>
         <Footer />

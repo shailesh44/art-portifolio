@@ -112,7 +112,7 @@ export default function ImageLightbox({
               className="max-h-[82vh] w-auto max-w-full h-auto object-contain rounded-lg"
             />
             {showTitle && currentItem.title && (
-              <p className="mt-4 text-center text-2xl text-black tracking-wide">
+              <p className="mt-2.5 text-center text-2xl leading-tight text-black tracking-wide">
                 {currentItem.title}
               </p>
             )}
