@@ -70,7 +70,7 @@ export default function AboutPage() {
               rel="noopener noreferrer"
               className="text-black underline underline-offset-4 hover:text-gray-600 transition"
             >
-              karansketchbook
+              @karansketchbook
             </a>
           </p>
         </div>

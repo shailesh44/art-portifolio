@@ -25,7 +25,9 @@ export default function Footer() {
             <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
             <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
           </svg>
-          <span>Instagram (karansketchbook)</span>
+          <span>
+            Instagram (@karansketchbook)
+          </span>
         </a>
 
         <a
@@ -43,7 +45,9 @@ export default function Footer() {
           >
             <path d="M2 6.5h5.2c2.1 0 3.4 1 3.4 2.7 0 1.2-.6 2-1.6 2.4 1.3.4 2 1.4 2 2.8 0 1.9-1.4 3.1-3.7 3.1H2v-11zm2.2 2v2.4h2.7c.9 0 1.4-.4 1.4-1.2s-.5-1.2-1.4-1.2H4.2zm0 4.3v2.7h2.9c1 0 1.6-.5 1.6-1.35 0-.9-.6-1.35-1.6-1.35H4.2zM15.4 7.2h5v1.4h-5V7.2zM18 9.8c2.3 0 3.9 1.6 3.9 4.1v.6h-5.7c.2 1 .9 1.5 1.9 1.5.8 0 1.4-.3 1.7-.8l1.7.8c-.7 1.1-1.8 1.7-3.5 1.7-2.4 0-4-1.6-4-4s1.6-3.9 4-3.9zm-1.8 3.1h3.5c-.2-.9-.8-1.5-1.7-1.5-.9 0-1.5.6-1.8 1.5z" />
           </svg>
-          <span>Behance (karansketchbook)</span>
+          <span>
+            Behance (@karansketchbook)
+          </span>
         </a>
       </div>
     </footer>

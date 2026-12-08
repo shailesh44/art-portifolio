@@ -34,7 +34,7 @@ export default async function BookDetail({ params }) {
           className="inline-flex items-center gap-2 text-lg text-gray-600 hover:text-black transition leading-tight"
         >
           <ArrowLeft size={18} />
-          <span>Back to Picture Book</span>
+          <span>Back to Picture Books</span>
         </Link>
       </div>
 

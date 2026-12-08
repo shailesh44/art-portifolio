@@ -3,13 +3,13 @@ import Link from "next/link";
 import { childrensBooks } from "../data/childrensBooks";
 
 export const metadata = {
-  title: "Picture Book | Karan Sketchbook",
+  title: "Picture Books | Karan Sketchbook",
 };
 
 export default function ChildrensBookPage() {
   return (
     <section className="mt-1 sm:mt-2">
-      <h1 className="text-3xl font-bold text-center mb-5 sm:mb-6 leading-tight">Picture Book</h1>
+      <h1 className="text-3xl font-bold text-center mb-5 sm:mb-6 leading-tight">Picture Books</h1>
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
         {childrensBooks.map((book, idx) => (
           <Link key={book.slug} href={`/childrensbook/${book.slug}`} className="block group">

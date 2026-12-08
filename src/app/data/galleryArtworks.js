@@ -1,5 +1,26 @@
 export const galleryArtworks = [
   {
+    id: "gilbert-pugleys-tiny-boat",
+    title: "Gilbert Pugley's Tiny Boat",
+    src: "/images/gallery/18-gilbert-pugleys-tiny-boat.webp",
+    width: 1800,
+    height: 1800,
+  },
+  {
+    id: "nervous-nina-knits-a-hat",
+    title: "Nervous Nina Knits A Hat",
+    src: "/images/gallery/19-nervous-nina-knits-a-hat.webp",
+    width: 1800,
+    height: 1800,
+  },
+  {
+    id: "three-eggs-for-willy-prescott",
+    title: "Three Egg's for Willy Prescott",
+    src: "/images/gallery/20-three-eggs-for-willy-prescott.webp",
+    width: 1800,
+    height: 1800,
+  },
+  {
     id: "bedtime-stories",
     title: "Bedtime Stories",
     src: "/images/gallery/01-bedtime-stories.webp",

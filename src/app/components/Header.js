@@ -15,7 +15,7 @@ const navItems = [
     isActivePath: (pathname) => pathname === "/" || pathname.startsWith("/gallery"),
   },
   {
-    label: "PICTURE BOOK",
+    label: "PICTURE BOOKS",
     href: "/childrensbook",
     gif: "/navbar/Picture%20books.gif",
     gifWidth: 1384,
