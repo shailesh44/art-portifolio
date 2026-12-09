@@ -44,12 +44,12 @@ export default function AboutPage() {
             <h2 className="text-2xl font-bold leading-tight">Let's work together</h2>
             <p>
               If you have a story you'd love to bring to life, I'd be happy to hear about it. I'm currently open for
-              picture book commissions, book covers, and literary representation. Drop me an email at{" "}
+              picture book commissions, book covers, and literary representation. Drop me an{" "}
               <a
                 href="mailto:karansketchbook@gmail.com"
                 className="underline underline-offset-4 hover:text-gray-600 transition"
               >
-                karansketchbook@gmail.com
+                email
               </a>
               , or send a note through the{" "}
               <Link
@@ -63,15 +63,16 @@ export default function AboutPage() {
           </div>
 
           <p className="text-lg text-gray-600 pt-0.5 leading-tight">
-            Follow my work and behind-the-scenes on Instagram:{" "}
+            Follow my work and behind-the-scenes on{" "}
             <a
               href="https://www.instagram.com/karansketchbook/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-black underline underline-offset-4 hover:text-gray-600 transition"
             >
-              @karansketchbook
+              Instagram
             </a>
+            .
           </p>
         </div>
       </div>

@@ -12,12 +12,12 @@ export default function ContactPage() {
       <div className="text-center mb-5 space-y-1.5">
         <h1 className="text-3xl font-bold leading-tight">Contact</h1>
         <p className="text-xl text-gray-600 leading-[1.15]">
-          Have a story, book project, or commission in mind? Send a note below or email me directly at{" "}
+          Have a story, book project, or commission in mind? Send a note below or{" "}
           <a
             href="mailto:karansketchbook@gmail.com"
             className="text-black underline underline-offset-4 hover:text-gray-600 transition"
           >
-            karansketchbook@gmail.com
+            email me directly
           </a>
           .
         </p>

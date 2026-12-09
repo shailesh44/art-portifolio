@@ -84,13 +84,6 @@ export const galleryArtworks = [
     height: 1800,
   },
   {
-    id: "summertimes",
-    title: "Summertimes",
-    src: "/images/gallery/16-summertimes.webp",
-    width: 1800,
-    height: 1052,
-  },
-  {
     id: "reading",
     title: "Reading",
     src: "/images/gallery/14-reading.webp",

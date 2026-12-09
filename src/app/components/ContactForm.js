@@ -22,7 +22,7 @@ const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 export default function ContactForm() {
   const [form, setForm] = useState(INITIAL_FORM);
   const [status, setStatus] = useState("idle"); // idle | submitting | success | error
-  const [feedback, setFeedback] = useState("");
+  const [feedback, setFeedback] = useState(null);
   const isSubmittingRef = useRef(false);
 
   const handleChange = (e) => {
@@ -30,7 +30,7 @@ export default function ContactForm() {
     setForm((prev) => ({ ...prev, [name]: value }));
     if (status === "error") {
       setStatus("idle");
-      setFeedback("");
+      setFeedback(null);
     }
   };
 
@@ -51,16 +51,17 @@ export default function ContactForm() {
     const validationError = validate();
     if (validationError) {
       setStatus("error");
-      setFeedback(validationError);
+      setFeedback({ message: validationError });
       return;
     }
 
     const accessKey = process.env.NEXT_PUBLIC_FORM_API_KEY;
     if (!accessKey) {
       setStatus("error");
-      setFeedback(
-        "The contact form is not configured right now. Please email me directly at karansketchbook@gmail.com."
-      );
+      setFeedback({
+        message: "The contact form is not configured right now. Please ",
+        includeEmailLink: true,
+      });
       return;
     }
 
@@ -69,7 +70,7 @@ export default function ContactForm() {
 
     isSubmittingRef.current = true;
     setStatus("submitting");
-    setFeedback("");
+    setFeedback(null);
 
     try {
       const payload = {
@@ -97,21 +98,28 @@ export default function ContactForm() {
 
       if (response.ok && result.success) {
         setStatus("success");
-        setFeedback("Thank you for reaching out! Your message has been sent, and I'll get back to you soon.");
+        setFeedback({
+          message: "Thank you for reaching out! Your message has been sent, and I'll get back to you soon.",
+        });
         setForm(INITIAL_FORM);
         formElement.reset();
       } else {
         setStatus("error");
         setFeedback(
-          result.message ||
-            "Something went wrong while sending your message. Please try again or email karansketchbook@gmail.com."
+          result.message
+            ? { message: result.message }
+            : {
+                message: "Something went wrong while sending your message. Please try again or ",
+                includeEmailLink: true,
+              }
         );
       }
     } catch {
       setStatus("error");
-      setFeedback(
-        "Unable to send right now. Please check your connection or email karansketchbook@gmail.com."
-      );
+      setFeedback({
+        message: "Unable to send right now. Please check your connection or ",
+        includeEmailLink: true,
+      });
     } finally {
       isSubmittingRef.current = false;
     }
@@ -161,7 +169,7 @@ export default function ContactForm() {
           onChange={handleChange}
           required
           autoComplete="email"
-          placeholder="you@example.com"
+          placeholder="Your email address"
           className={fieldClass}
         />
       </div>
@@ -199,7 +207,7 @@ export default function ContactForm() {
           name="socialOrWebsite"
           value={form.socialOrWebsite}
           onChange={handleChange}
-          placeholder="@handle or website link"
+          placeholder="Instagram handle or website link"
           className={fieldClass}
         />
       </div>
@@ -238,7 +246,18 @@ export default function ContactForm() {
             status === "success" ? "text-black" : "text-red-700"
           }`}
         >
-          {feedback}
+          {feedback.message}
+          {feedback.includeEmailLink && (
+            <>
+              <a
+                href="mailto:karansketchbook@gmail.com"
+                className="underline underline-offset-4 hover:text-red-900"
+              >
+                email me directly
+              </a>
+              .
+            </>
+          )}
         </p>
       )}
     </form>
